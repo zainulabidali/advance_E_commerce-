@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "762594408986",
+    "project_id": "advance-e-commerce-app",
+    "storage_bucket": "advance-e-commerce-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:762594408986:android:20ec816f8ad3361d716fa3",
+        "android_client_info": {
+          "package_name": "com.example.advance_e_commerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAe1PeOckIh4cYky7TYDHPeza4Y7RgjFRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
